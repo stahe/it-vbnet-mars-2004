@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -475,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="accesso-al-database.html" class="md-nav__link">
+      <a href="accesso-alle-banche-dati.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Accesso al database
+    7. Accesso alle banche dati
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="----thread-di-esecuzione.html" class="md-nav__link">
+      <a href="----i-thread-di-esecuzione.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8.     Thread di esecuzione
+    8.     I thread di esecuzione
   
 
     
@@ -529,14 +531,14 @@
   
   
     <li class="md-nav__item">
-      <a href="programmazione-tcpip.html" class="md-nav__link">
+      <a href="programmazione-tcp-ip.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Programmazione TCP/IP
+    9. Programmazione TCP-IP
   
 
     
@@ -563,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    10. Servizi web
+    10. Servizi Web
   
 
     
@@ -621,22 +623,28 @@
 
 
 <h1 id="1-introduzione">1. <span style="color: #365f91">Introduzione</span></h1>
-<p>Il PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQAD5UblE-SJTrNih4NpaWgBAaIDrSnkv99qUsajXcgUC5Y?e=mhuU9U">QUI</a>|.</p>
-<p>VB.NET è un linguaggio relativamente nuovo. È disponibile in versione beta dal 2000 ed è stato rilasciato ufficialmente nel febbraio 2002 insieme alla piattaforma .NET di Microsoft, alla quale è legato. VB.NET può funzionare solo in questo ambiente di runtime, attualmente disponibile solo su macchine Windows NT, 2000 e XP.</p>
-<p>Con la piattaforma .NET sono emersi tre nuovi linguaggi: C#, VB.NET e JScript.NET. C# è in gran parte una “copia” di Java. VB.NET e JScript.NET sono estensioni di Visual Basic e JScript per la piattaforma .NET. Questa piattaforma mette a disposizione dei programmi in esecuzione al suo interno un insieme molto ampio di classi, molto simili a quelle presenti nelle macchine virtuali Java. Come prima approssimazione, possiamo dire che la piattaforma .NET è un ambiente di runtime analogo a quello di una macchina virtuale Java. Tuttavia, è necessario notare due differenze importanti:</p>
+<p>Il codice PDF di questo documento è disponibile |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQAD5UblE-SJTrNih4NpaWgBAaIDrSnkv99qUsajXcgUC5Y?e=wCQUq2">QUI</a>|.</p>
+<p>VB.NET è un linguaggio recente. È stato disponibile in versione beta a partire dal 2000, prima di essere ufficialmente rilasciato nel febbraio 2002, contemporaneamente alla piattaforma .NET di Microsoft a cui è collegato. VB.NET può funzionare solo con questo ambiente di esecuzione, attualmente disponibile solo sui sistemi Windows NT, 2000 e XP.</p>
+<p>Con la piattaforma .NET sono comparsi tre nuovi linguaggi: C#, VB.VET e JSCRIPT.NET. C# è in gran parte una «copia» di Java. VB.NET e JSCRIPT.NET sono estensioni di Visual Basic e JScript per la piattaforma .NET. Quest’ultima mette a disposizione dei programmi che vi vengono eseguiti un insieme molto ampio di classi, molto simili a quelle che si trovano all’interno delle macchine virtuali Java. In prima approssimazione, si può affermare che la piattaforma .NET sia un ambiente di esecuzione analogo a quello di una macchina virtuale Java. Si possono tuttavia notare due differenze importanti:</p>
 <ul>
-<li>La piattaforma .NET funziona solo su macchine Windows, mentre Java funziona su vari sistemi operativi (Windows, Unix, Macintosh).</li>
-<li>La piattaforma .NET consente l&#x27;esecuzione di programmi scritti in linguaggi diversi. Tutto ciò che è richiesto è che il compilatore sia in grado di generare codice IL (Intermediate Language), che viene eseguito dalla macchina virtuale .NET. Tutte le classi .NET sono disponibili per i linguaggi compatibili con .NET, il che tende a sfumare le differenze tra i linguaggi nella misura in cui i programmi fanno ampio uso di queste classi. La scelta di un linguaggio .NET è più una questione di preferenza che di prestazioni.</li>
+  <li>la piattaforma .NET funziona solo su macchine Windows, mentre Java funziona su diversi sistemi operativi (Windows, Unix, Macintosh).
+  </li>
+  <li>la piattaforma .NET consente l’esecuzione di programmi scritti in diversi linguaggi. È sufficiente che il compilatore di tali linguaggi sia in grado di generare codice IL (Intermediate Language), codice eseguito dalla macchina virtuale .NET. Tutte le classi di .NET sono disponibili per i linguaggi compatibili con .NET, il che tende ad appianare le differenze tra i linguaggi nella misura in cui i programmi utilizzano ampiamente tali classi. La scelta di un linguaggio .NET diventa una questione di gusto più che di prestazioni.
+  </li>
 </ul>
-<p>Proprio come Java non può essere ignorato, lo stesso vale per la piattaforma .NET, sia per il vasto numero di macchine Windows in uso sia per gli sforzi di Microsoft nel promuoverla e affermarla. C# sembra essere una buona scelta per iniziare con .NET, in particolare per i programmatori Java, data la stretta parentela tra i due linguaggi. In seguito, si può facilmente passare da C# a VB.NET o a un altro linguaggio .NET. La sintassi cambierà, ma le classi .NET rimarranno le stesse. Contrariamente alle apparenze, il passaggio da VB a VB.NET è difficile. VB non è un linguaggio orientato agli oggetti, mentre VB.NET lo è interamente. I programmatori VB si troveranno quindi di fronte a concetti con cui non hanno familiarità. Sembra più facile affrontarli mettendo da parte ciò che si conosce di VB. Pertanto, nel seguito faremo solo pochi riferimenti a VB.</p>
-<p>Questo documento non è un corso completo. È destinato a persone che conoscono già la programmazione e vogliono imparare VB.NET. Segue la struttura del documento &quot;Introduzione al linguaggio C#&quot; dello stesso autore per facilitare il confronto tra i due linguaggi. Infatti, qui ho utilizzato traduttori automatici da C# a VB.NET. Sebbene non siano del tutto perfetti, questi traduttori svolgono comunque dall&#x27;80 al 100% del lavoro, a seconda dei casi. Quindi, quando leggerete il codice del programma VB.NET che segue, tenete presente che è stato prima generato da una macchina e poi rivisto da me secondo necessità. Vi imbatterete quindi in &quot;frasi&quot; di programmazione che potreste non aver mai usato voi stessi.</p>
-<p>I seguenti libri mi sono stati utili:</p>
+
+<p>Così come non si può ignorare Java, non si può ignorare nemmeno la piattaforma .NET, sia per via dell’enorme parco macchine Windows installate, sia per l’impegno profuso da Microsoft nel promuoverla e imporla. Sembra che C# sia una buona scelta per iniziare con .NET, in particolare per i programmatori Java, data la grande somiglianza tra questi due linguaggi. Successivamente sarà possibile passare facilmente da C# a VB.NET o a un altro linguaggio .NET. La sintassi cambierà, ma le classi .NET rimarranno le stesse. Contrariamente a quanto possa sembrare, il passaggio da VB a VB.NET è difficile. VB non è un linguaggio orientato agli oggetti, mentre VB.NET lo è completamente. Il programmatore di VB si troverà quindi a dover affrontare concetti che non padroneggia. Sembra più semplice affrontarli dimenticando ciò che si conosce di VB. Pertanto, nel prosieguo faremo solo pochi riferimenti a VB.</p>
+<p>Questo documento non è un corso esaustivo. È destinato a persone che conoscono già la programmazione e che desiderano scoprire VB.NET. Riprende la struttura del documento «Introduzione al linguaggio C#» dello stesso autore, al fine di facilitare il confronto tra i due linguaggi. In effetti, ho utilizzato qui dei traduttori automatici da C# a VB.NET. Pur non essendo del tutto perfetti, questi traduttori svolgono comunque dall’80 al 100% del lavoro, a seconda dei casi. Si tenga quindi presente, leggendo il codice dei programmi VB.NET che seguiranno, che esso è stato inizialmente generato da una macchina e poi rielaborato da me, se necessario. Si incontrano così alcune «soluzioni» di programmazione che forse non si sarebbero utilizzate autonomamente.</p>
+<p>I seguenti libri mi sono stati d’aiuto:</p>
 <ul>
-<li>Professional C# Programming, Wrox Publishing</li>
-<li>C# and .NET, Gérard Leblanc, Eyrolles</li>
+  <li>Professional C# programming, Edizioni Wrox
+  </li>
+  <li>C# e .NET, Gérard Leblanc, Edizioni Eyrolles
+  </li>
 </ul>
-<p>Si tratta di due libri eccellenti che consiglio di leggere. La traduzione dei programmi C# in VB.NET è stata ottenuta utilizzando un traduttore disponibile all&#x27;indirizzo (marzo 2004) <em>http://authors.aspalliance.com/aldotnet/examples/translate.aspx</em>. Tutto il resto è stato ottenuto utilizzando la documentazione di Visual Studio.NET.</p>
-<p>Serge Tahé, marzo 2004</p>
+
+<p>Si tratta di due eccellenti opere che consiglio vivamente di leggere. La traduzione dei programmi C# in VB.NET è stata ottenuta tramite un traduttore disponibile all’indirizzo (marzo 2004) <em>http://authors.aspalliance.com/aldotnet/examples/translate.aspx</em>. Tutto il resto è stato ottenuto grazie alla documentazione di Visual studio.NET.</p>
+<p><strong>Serge Tahé</strong>, marzo 2004</p>
 
 
 
